@@ -8,13 +8,26 @@ jobs:
     runs-on: ubuntu-latest
     environment: CogAfca
     steps:
-      - name: Apply Changes from Source Control on CogAfca
-        uses: ServiceNow/sncicd-sourcecontrol-apply@master
-        env:
-          nowUsername: ${{ secrets.SN_USERNAME }}
-          nowPassword: ${{ secrets.SN_PASSWORD }}
-          nowInstallInstance: ${{ secrets.SN_INSTANCE }}
-          appSysID: ${{ secrets.SN_APP_SYS_ID }}
-          credentialSysID: ${{ secrets.SN_CRED_SYS_ID }}
-          repoURL: https://github.com/kanna008/spf-core-poc.git
-          branchName: main
+      - name: Import & Apply App from Source Control on CogAfca
+        run: |
+          INSTANCE_URL="${{ secrets.SN_INSTANCE }}"
+          INSTANCE_URL="https://${INSTANCE_URL#https://}"
+          INSTANCE_URL="${INSTANCE_URL%/}"
+
+          RESPONSE=$(curl -s -w "\n%{http_code}" -X POST \
+            "$INSTANCE_URL/api/sn_cicd/sc/apply_changes?app_sys_id=${{ secrets.SN_APP_SYS_ID }}&branch_name=main" \
+            -u "${{ secrets.SN_USERNAME }}:${{ secrets.SN_PASSWORD }}" \
+            -H "Accept: application/json" \
+            -H "Content-Type: application/json" \
+            -d "{\"repo_url\":\"https://github.com\",\"credential_sys_id\":\"${{ secrets.SN_CRED_SYS_ID }}\"}")
+
+          HTTP_BODY=$(echo "$RESPONSE" | sed '$d')
+          HTTP_CODE=$(echo "$RESPONSE" | tail -n1)
+
+          echo "HTTP Status: $HTTP_CODE"
+          echo "Response: $HTTP_BODY"
+
+          if [ "$HTTP_CODE" -ge 400 ]; then
+            echo "Deployment failed!"
+            exit 1
+          fi
