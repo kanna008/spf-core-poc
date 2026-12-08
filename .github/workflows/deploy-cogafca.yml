@@ -1,0 +1,20 @@
+name: Deploy SPF Core POC to CogAfca
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy-to-cogafca:
+    runs-on: ubuntu-latest
+    environment: CogAfca
+    steps:
+      - name: Apply Changes from Source Control on CogAfca
+        uses: ServiceNow/sncicd-sourcecontrol-apply@master
+        env:
+          nowUsername: ${{ secrets.SN_USERNAME }}
+          nowPassword: ${{ secrets.SN_PASSWORD }}
+          nowInstallInstance: ${{ secrets.SN_INSTANCE }}
+          appSysID: ${{ secrets.SN_APP_SYS_ID }}
+          credentialSysID: ${{ secrets.SN_CRED_SYS_ID }}
+          repoURL: https://github.com/kanna008/spf-core-poc.git
+          branchName: main
