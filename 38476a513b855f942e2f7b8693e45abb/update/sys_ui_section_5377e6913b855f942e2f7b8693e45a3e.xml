@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Case" section_id="5377e6913b855f942e2f7b8693e45a3e" sys_domain="global" table="x_snc_spf_core_poc_poc_compliant_case" version="3" view="external_location_agent">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sn_res_shaper_resolution_shaper.xml</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>5f77e6913b855f942e2f7b8693e45a6d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter display_value="ResolutionShaper">58dca524d77002004f1e82285e610309</sys_ui_formatter>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type>formatter</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>9777e6913b855f942e2f7b8693e45a55</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>df77e6913b855f942e2f7b8693e45a3f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>contact_type</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>9777e6913b855f942e2f7b8693e45a56</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>account</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>df77e6913b855f942e2f7b8693e45a40</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>contact</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>9777e6913b855f942e2f7b8693e45a57</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>requesting_service_organization</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>df77e6913b855f942e2f7b8693e45a41</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>install_base</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>9777e6913b855f942e2f7b8693e45a58</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>partner</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>df77e6913b855f942e2f7b8693e45a42</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>partner_contact</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>9777e6913b855f942e2f7b8693e45a59</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>df77e6913b855f942e2f7b8693e45a43</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>needs_attention</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>9777e6913b855f942e2f7b8693e45a5a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>opened_at</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>9777e6913b855f942e2f7b8693e45a51</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>priority</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>9777e6913b855f942e2f7b8693e45a5b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>service_organization</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>9777e6913b855f942e2f7b8693e45a52</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assignment_group</element>
+            <position>15</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>9777e6913b855f942e2f7b8693e45a5c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_to</element>
+            <position>16</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>9777e6913b855f942e2f7b8693e45a53</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>17</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>9777e6913b855f942e2f7b8693e45a5d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>short_description</element>
+            <position>18</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>9777e6913b855f942e2f7b8693e45a54</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>cxs_table_search.xml</element>
+            <position>19</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>5f77e6913b855f942e2f7b8693e45a6a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter display_value="Contextual Search Results">11eb1622eb1121003623666cd206fe56</sys_ui_formatter>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type>formatter</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>REL.sn_customerservice_case.REL:bb260316c301120095ccd02422d3aed9</element>
+            <position>20</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>5f77e6913b855f942e2f7b8693e45a6b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type>list</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>special_handling_notes</element>
+            <position>21</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_id>5f77e6913b855f942e2f7b8693e45a6c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter display_value="Special Handling Notes Pop Up">07103c0dc351120095ccd02422d3ae9b</sys_ui_formatter>
+            <sys_ui_section caption="Case" display_value="Case" name="x_snc_spf_core_poc_poc_compliant_case" sys_domain="global" view="9052ee235b1602100c7609f8e281c7a5">5377e6913b855f942e2f7b8693e45a3e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <type>formatter</type>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Case</caption>
+            <header>false</header>
+            <name>x_snc_spf_core_poc_poc_compliant_case</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 11:50:25</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5377e6913b855f942e2f7b8693e45a3e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_spf_core_poc_poc_compliant_case</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="SPF Core POC" source="x_snc_spf_core_poc">38476a513b855f942e2f7b8693e45abb</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SPF Core POC">38476a513b855f942e2f7b8693e45abb</sys_scope>
+            <sys_update_name>sys_ui_section_5377e6913b855f942e2f7b8693e45a3e</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 11:50:25</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="External Location Agent" name="external_location_agent">9052ee235b1602100c7609f8e281c7a5</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

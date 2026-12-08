@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 11:50:08</sys_created_on>
+        <sys_id>176722913b855f942e2f7b8693e45a36</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_spf_core_poc_poc_compliant_case.x_snc_spf_core_poc.poc_compliant_case_user</sys_name>
+        <sys_package display_value="SPF Core POC" source="x_snc_spf_core_poc">38476a513b855f942e2f7b8693e45abb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SPF Core POC">38476a513b855f942e2f7b8693e45abb</sys_scope>
+        <sys_security_acl display_value="x_snc_spf_core_poc_poc_compliant_case">4f6722913b855f942e2f7b8693e45a21</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_176722913b855f942e2f7b8693e45a36</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 11:50:08</sys_updated_on>
+        <sys_user_role display_value="x_snc_spf_core_poc.poc_compliant_case_user" name="x_snc_spf_core_poc.poc_compliant_case_user">4f67ee513b855f942e2f7b8693e45afc</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
