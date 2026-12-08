@@ -19,7 +19,7 @@ jobs:
             -u "${{ secrets.SN_USERNAME }}:${{ secrets.SN_PASSWORD }}" \
             -H "Accept: application/json" \
             -H "Content-Type: application/json" \
-            -d "{\"repo_url\":\"https://github.com\",\"credential_sys_id\":\"${{ secrets.SN_CRED_SYS_ID }}\"}")
+            -d "{\"repo_url\":\"https://github.com/kanna008/spf-core-poc.git\",\"credential_sys_id\":\"${{ secrets.SN_CRED_SYS_ID }}\"}")
 
           HTTP_BODY=$(echo "$RESPONSE" | sed '$d')
           HTTP_CODE=$(echo "$RESPONSE" | tail -n1)
