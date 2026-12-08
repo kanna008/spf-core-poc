@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default user role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>JCj+25Vg1zsoWdLpniLZ4tTU3jUqYduNunHwMNNhIP4=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_snc_spf_core_poc.user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 11:49:26</sys_created_on>
+        <sys_id>cd476a513b855f942e2f7b8693e45ae3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_spf_core_poc.user</sys_name>
+        <sys_package display_value="SPF Core POC" source="x_snc_spf_core_poc">38476a513b855f942e2f7b8693e45abb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SPF Core POC">38476a513b855f942e2f7b8693e45abb</sys_scope>
+        <sys_update_name>sys_user_role_cd476a513b855f942e2f7b8693e45ae3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 11:49:26</sys_updated_on>
+    </sys_user_role>
+</record_update>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Financial Services Complaint Management" source="sn_bom_compl">6ee0a408535f60108856ddeeff7b120d</dependency>
+        <min_version>2.7.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 11:50:10</sys_created_on>
+        <sys_id>b36762913b855f942e2f7b8693e45a32</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="SPF Core POC" source="x_snc_spf_core_poc">38476a513b855f942e2f7b8693e45abb</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 11:50:10</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

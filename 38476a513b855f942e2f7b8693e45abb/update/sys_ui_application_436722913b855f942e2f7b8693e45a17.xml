@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_application">
+    <sys_ui_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <hint/>
+        <name>POC Compliant case</name>
+        <order/>
+        <roles>x_snc_spf_core_poc.poc_compliant_case_user</roles>
+        <sys_class_name>sys_ui_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 11:50:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>436722913b855f942e2f7b8693e45a17</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>POC Compliant case</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="SPF Core POC" source="x_snc_spf_core_poc">38476a513b855f942e2f7b8693e45abb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SPF Core POC">38476a513b855f942e2f7b8693e45abb</sys_scope>
+        <sys_update_name>sys_ui_application_436722913b855f942e2f7b8693e45a17</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 11:50:08</sys_updated_on>
+    </sys_ui_application>
+</record_update>
