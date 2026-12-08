@@ -10,9 +10,7 @@ jobs:
     steps:
       - name: Import App from Source Control onto CogAfca
         run: |
-          INSTANCE_URL="${{ secrets.SN_INSTANCE }}"
-          INSTANCE_URL="https://${INSTANCE_URL#https://}"
-          INSTANCE_URL="${INSTANCE_URL%/}"
+          INSTANCE_URL="https://github.com/kanna008/spf-core-poc.git"
 
           RESPONSE=$(curl -s -w "\n%{http_code}" -X POST \
             "$INSTANCE_URL/api/sn_cicd/sc/import" \
