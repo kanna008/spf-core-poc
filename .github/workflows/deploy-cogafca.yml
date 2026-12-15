@@ -15,7 +15,7 @@ jobs:
           INSTANCE_URL="${INSTANCE_URL%/}"
 
           RESPONSE=$(curl -s -w "\n%{http_code}" -G -X POST \
-            "$INSTANCE_URL/api/sn_cicd/sc/import" \
+            "$INSTANCE_URL/api/sn_cicd/sc/apply_changes" \
             -u "${{ secrets.SN_USERNAME }}:${{ secrets.SN_PASSWORD }}" \
             -H "Accept: application/json" \
             --data-urlencode "repo_url=https://github.com/kanna008/spf-core-poc.git" \
