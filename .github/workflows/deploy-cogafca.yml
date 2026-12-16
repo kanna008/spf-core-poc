@@ -29,13 +29,11 @@ jobs:
           echo "Detected App Sys ID: $APP_SYS_ID"
           echo "Detected App Scope: $APP_SCOPE"
 
-          # 1. Trigger Apply Remote Changes on CogAfca via JSON body
+          # 1. Trigger Apply Remote Changes on CogAfca using exact query parameter app_sys_id
           RESPONSE=$(curl -s -w "\n%{http_code}" -X POST \
-            "$INSTANCE_URL/api/sn_cicd/sc/apply_changes" \
+            "$INSTANCE_URL/api/sn_cicd/sc/apply_changes?app_sys_id=${APP_SYS_ID}&branch_name=main" \
             -u "$AUTH" \
-            -H "Accept: application/json" \
-            -H "Content-Type: application/json" \
-            -d "{\"app_sys_id\":\"${APP_SYS_ID}\",\"app_scope\":\"${APP_SCOPE}\",\"branch_name\":\"main\"}")
+            -H "Accept: application/json")
 
           HTTP_BODY=$(echo "$RESPONSE" | sed '$d')
           HTTP_CODE=$(echo "$RESPONSE" | tail -n1)
