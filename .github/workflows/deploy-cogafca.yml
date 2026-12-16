@@ -9,6 +9,7 @@ on:
 jobs:
   deploy-to-cogafca:
     runs-on: ubuntu-latest
+    environment: CogAfca
     steps:
       - name: Apply Remote Changes from Source Control onto CogAfca
         run: |
