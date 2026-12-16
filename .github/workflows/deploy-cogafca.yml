@@ -1,26 +1,29 @@
 name: Deploy SPF Core POC to CogAfca
 
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 jobs:
   deploy-to-cogafca:
     runs-on: ubuntu-latest
-    environment: CogAfca
     steps:
-      - name: Import App from Source Control onto CogAfca
+      - name: Apply Remote Changes from Source Control onto CogAfca
         run: |
           INSTANCE_URL="${{ secrets.SN_INSTANCE }}"
           INSTANCE_URL="https://${INSTANCE_URL#https://}"
           INSTANCE_URL="${INSTANCE_URL%/}"
+          AUTH="${{ secrets.SN_USERNAME }}:${{ secrets.SN_PASSWORD }}"
 
+          # 1. Trigger Apply Remote Changes on CogAfca
           RESPONSE=$(curl -s -w "\n%{http_code}" -G -X POST \
             "$INSTANCE_URL/api/sn_cicd/sc/apply_changes" \
-            -u "${{ secrets.SN_USERNAME }}:${{ secrets.SN_PASSWORD }}" \
+            -u "$AUTH" \
             -H "Accept: application/json" \
-            --data-urlencode "repo_url=https://github.com/kanna008/spf-core-poc.git" \
-            --data-urlencode "branch_name=main" \
-            --data-urlencode "credential_sys_id=${{ secrets.SN_CRED_SYS_ID }}")
+            --data-urlencode "sys_id=${{ secrets.SN_APP_SYS_ID }}" \
+            --data-urlencode "branch_name=main")
 
           HTTP_BODY=$(echo "$RESPONSE" | sed '$d')
           HTTP_CODE=$(echo "$RESPONSE" | tail -n1)
@@ -29,6 +32,33 @@ jobs:
           echo "Response: $HTTP_BODY"
 
           if [ "$HTTP_CODE" -ge 400 ]; then
-            echo "Deployment failed!"
+            echo "::error::Failed to start apply_changes."
             exit 1
+          fi
+
+          # 2. Poll ServiceNow CI/CD Progress API until finished
+          PROGRESS_ID=$(echo "$HTTP_BODY" | jq -r '.result.links.progress.id // empty')
+          
+          if [ -n "$PROGRESS_ID" ]; then
+            echo "Tracking progress ID: $PROGRESS_ID"
+            while true; do
+              sleep 5
+              PROG_RESP=$(curl -s -u "$AUTH" -H "Accept: application/json" \
+                "$INSTANCE_URL/api/sn_cicd/progress/$PROGRESS_ID")
+              
+              STATUS=$(echo "$PROG_RESP" | jq -r '.result.status')
+              STATUS_LABEL=$(echo "$PROG_RESP" | jq -r '.result.status_label')
+              PERCENT=$(echo "$PROG_RESP" | jq -r '.result.percent_complete')
+              
+              echo "Progress: ${PERCENT}% - Status: $STATUS_LABEL ($STATUS)"
+              
+              # Status 2 = Successful, 3 = Failed, 4 = Canceled
+              if [ "$STATUS" == "2" ]; then
+                echo "Deployment to CogAfca completed successfully!"
+                break
+              elif [ "$STATUS" == "3" ] || [ "$STATUS" == "4" ]; then
+                echo "::error::Deployment failed: $PROG_RESP"
+                exit 1
+              fi
+            done
           fi
