@@ -19,12 +19,10 @@ jobs:
           AUTH="${{ secrets.SN_USERNAME }}:${{ secrets.SN_PASSWORD }}"
 
           # 1. Trigger Apply Remote Changes on CogAfca
-          RESPONSE=$(curl -s -w "\n%{http_code}" -G -X POST \
-            "$INSTANCE_URL/api/sn_cicd/sc/apply_changes" \
+          RESPONSE=$(curl -s -w "\n%{http_code}" -X POST \
+            "$INSTANCE_URL/api/sn_cicd/sc/apply_changes?sys_id=${{ secrets.SN_APP_SYS_ID }}&branch_name=main" \
             -u "$AUTH" \
-            -H "Accept: application/json" \
-            --data-urlencode "sys_id=${{ secrets.SN_APP_SYS_ID }}" \
-            --data-urlencode "branch_name=main")
+            -H "Accept: application/json")
 
           HTTP_BODY=$(echo "$RESPONSE" | sed '$d')
           HTTP_CODE=$(echo "$RESPONSE" | tail -n1)
